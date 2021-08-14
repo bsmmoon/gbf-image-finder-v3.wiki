@@ -7,7 +7,7 @@ Currently how things work
 - Using Gatsby on React. Initially tried Amplify together but I didn't like it.
 - Now it's hosted on Firebase Hosting. I tried number of options but this was the easiest one.
 - I use its Preview as a sort of staging before deployment to the production.
-- There is a proxy server dedicated to relaying image. This was done because Chrome doesn't like sending HTTP request from HTTPS domain.
+- There is a proxy server dedicated to relaying images. This was done because Chrome doesn't like sending HTTP request from HTTPS domain.
 - The proxy server will later help collecting images.
 - There is a scraper as well.
 - The most ambitious goal is to maintain this website without much intervention. Automation ho!
