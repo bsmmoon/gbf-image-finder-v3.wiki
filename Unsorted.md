@@ -1,4 +1,4 @@
-Currently how things work
+Unsorted notes of how things go or what I am thinking
 
 - Mostly doing stuff that I just wanna try even if it's not the best.
 - Development fully done in GCP VM instance. No need Linux VM on my struggling laptop.
